@@ -54,9 +54,12 @@ Abra `http://localhost:8080`.
 - Estilo e responsividade: `dist/style.css`.
 - Fontes: `dist/fonts.css` e `dist/assets/`.
 
-## Pendências comerciais
+## Checkout e entrega
 
-Os links de checkout ainda não foram fornecidos. Por isso, os botões dos planos abrem um aviso informando que o link será disponibilizado em breve. Para ativar as vendas, substitua essa ação pelos links reais de cada plano.
+Os botões dos planos abrem os checkouts Wiapy:
+
+- Kit Básico (R$ 9,90): https://pay.wiapy.com/Ff5LXdu1JZ
+- Kit Premium (R$ 19,90): https://pay.wiapy.com/fPUnQWwP0g
 
 A página informa entrega por WhatsApp e e-mail; o envio real deve ser configurado no checkout ou na plataforma de entrega. Este site estático não envia mensagens nem arquivos por conta própria.
 
